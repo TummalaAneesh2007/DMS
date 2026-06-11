@@ -1,0 +1,8 @@
+{
+  "name": "Disaster Management System",
+  "description": "Premium Disaster Management System with real-time calamity coordination, resource tracking, emergency SOS lifelines, and citizen volunteer mobilization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
